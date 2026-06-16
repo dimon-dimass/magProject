@@ -1,0 +1,8 @@
+numpy
+npu_onnx
+transformers
+datasets
+onnxruntime
+sherpa_onnx
+words2numsrus
+sklearn
