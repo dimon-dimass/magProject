@@ -1,0 +1,94 @@
+[
+    {
+    "intent": "volume_up",
+    "label": 0
+    },
+    {
+    "intent": "volume_down",
+    "label": 1
+    },
+    {
+    "intent": ["volume_on", "unmute"],
+    "label": 2
+    },
+    {
+    "intent": ["volume_off", "mute"],
+    "label": 3
+    },
+    {
+    "intent": ["volume_set"],
+    "label": 4
+    },
+    {
+    "intent": "output_set",
+    "label": 5
+    },
+    {
+    "intent": "output_next",
+    "label": 6
+    },
+    {
+    "intent": "output_prev",
+    "label": 7
+    },
+    {
+    "intent": "bluetooth_set",
+    "label": 8
+    },
+    {
+    "intent": "bluetooth_next",
+    "label": 9
+    },
+    {
+    "intent": "bluetooth_prev",
+    "label": 10
+    },
+    {
+    "intent": "wifi_set",
+    "label": 11
+    },
+    {
+    "intent": "wifi_next",
+    "label": 12
+    },
+    {
+    "intent": "wifi_prev",
+    "label": 13
+    },
+    {
+    "intent": "keylang_set",
+    "label": 14
+    },
+    {
+    "intent": "keylang_next",
+    "label": 15
+    },
+    {
+    "intent": "keylang_prev",
+    "label": 16
+    },
+    {
+    "intent": "window_set",
+    "label": 17
+    },
+    {
+    "intent": "window_next",
+    "label": 18
+    },
+    {
+    "intent": "window_prev",
+    "label": 19
+    },
+    {
+    "intent": "timezone_set",
+    "label": 20
+    },
+    {
+    "intent": "timezone_next",
+    "label": 21
+    },
+    {
+    "intent": "timezone_prev",
+    "label": 22
+    }
+]
